@@ -1,102 +1,58 @@
-# 🚢 Titanic Survival Analysis
-<img src="Screenshots/Titanic Analysis.png" width="800">
+<div align="center">
 
-## 📌 Project Overview
-This project analyzes the famous **Titanic dataset** (from Kaggle) to explore the factors that affected passenger survival.  
-The analysis covers data cleaning, exploratory data analysis (EDA), statistical testing, feature engineering, and visualization to extract meaningful insights.  
-A simple predictive model (Logistic Regression) is also implemented to demonstrate survival prediction.  
+<img src="docs/images/banner.webp" alt="Titanic Survival Analysis: who survived the Titanic, and what made the difference" width="100%" />
 
----
+**An exploration of 891 Titanic passengers in Python: cleaning the data, charting it and finding the patterns.**
 
-## 🎯 Objectives
-- Explore the Titanic dataset and understand passenger demographics.  
-- Clean and preprocess the data (handle missing values, drop irrelevant columns).  
-- Perform **exploratory data analysis (EDA)** to uncover survival patterns.  
-- Conduct **statistical tests** to validate relationships (e.g., Gender ↔ Survival).  
-- Create new **engineered features** (family size, age groups, travel status).  
-- Summarize **key findings** with clear, business-friendly insights.  
-- Build a **basic predictive model** to estimate survival outcomes.  
+<img src="https://img.shields.io/badge/Python-1E3A5F?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/pandas-1E3A5F?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/seaborn-1E3A5F?style=for-the-badge" alt="seaborn" />
+<img src="https://img.shields.io/badge/Jupyter-1E3A5F?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 
----
+[Findings](#findings) · [Method](#method) · [Run it](#run-it) · [Limitations](#limitations)
 
-## 📂 Project Structure
-├── Titanic_Analysis.ipynb                                                                                                                                 
-├── Titanic.csv                                                                                                                                                                     
-├── README.md  
+</div>
 
----
+## Findings
 
-## 🛠️ Tools & Libraries
-- **Python** (Pandas, NumPy)  
-- **Visualization:** Matplotlib, Seaborn    
-- **Environment:** Jupyter Notebook  
+<img src="docs/images/survival-rates.webp" alt="Survival rates: women 74%, men 19%; first class 63%, second 47%, third 24%; children under 13 58%; alone 30%, families of two to four 58%, families of five or more 16%" width="100%" />
 
----
+Overall, 38% of the passengers in this dataset survived.
 
-## 📊 Key Analysis & Insights
-- **Gender:** Females had a survival rate of ~74%, compared to ~19% for males.  
-- **Passenger Class:** 1st class passengers had much higher survival rates compared to 3rd class.  
-- **Age:** Children had better survival chances than adults.  
-- **Family Size:** Passengers traveling with family were more likely to survive than those alone.
+- **Being a woman mattered most.** 74% of women survived, against 19% of men.
+- **Class came next.** 63% of first class survived, against 24% of third class.
+- **Children did better than adults.** 58% of children aged 12 or under survived.
+- **A small family helped, a large one didn't.** Families of two to four people survived more often than people travelling alone, but families of five or more survived least.
 
----
+## Method
 
-## 🧩 Feature Engineering
-New features were created to strengthen the analysis:  
-- `FamilySize = SibSp + Parch + 1`  
-- `IsAlone = 1 if FamilySize == 1 else 0`  
-- `AgeGroup` (Child, Teen, Adult, Middle-aged, Senior)  
+1. Check the data for missing values and duplicates. Age, cabin and port have gaps.
+2. Fill missing ages with the median and mark missing cabins as unknown.
+3. Look for outliers in age and fare, and keep them, because they are real people.
+4. Add family size, travelling alone and age group.
+5. Chart survival against each of these.
 
----
+The full work, with every chart, is in [`Titanic_Analysis.ipynb`](Titanic_Analysis.ipynb). The figure above is drawn from [`Titanic.csv`](Titanic.csv) and leaves out passengers whose age is unknown in the age chart.
 
+## Run it
 
-## ✅ Conclusions
-- **Women and children first**: Gender and age were crucial in survival chances.  
-- **Wealth mattered**: 1st class passengers had priority access to lifeboats.  
-- **Traveling with family helped**: Family presence increased survival rates.  
-- These findings align with historical accounts of the Titanic disaster.  
+```bash
+git clone https://github.com/MahmoudNagiubX/Titanic-Survival-Analysis.git
+cd Titanic-Survival-Analysis
+pip install pandas numpy matplotlib seaborn jupyter
+jupyter notebook Titanic_Analysis.ipynb
+```
 
----
+## Limitations
 
-## 📊 Dashboard
-<table>
-  <tr>
-    <td><img src="Screenshots/1.png" width="300"></td>
-    <td><img src="Screenshots/2.png" width="300"></td>
-  </tr>
-  <tr>
-    <td><img src="Screenshots/3.png" width="300"></td>
-    <td><img src="Screenshots/4.png" width="300"></td>
-  </tr>
-</table>
+- This describes patterns. It doesn't include a prediction model or statistical tests.
+- In the notebook, 177 missing ages are filled with the median, which makes the adult group look larger than it really was.
+- The notebook leaves out a few babies whose age rounds to zero, so its child rate can differ slightly from the figure above.
 
-<table>
-  <tr>
-    <td><img src="Screenshots/5.png" width="300"></td>
-    <td><img src="Screenshots/6.png" width="300"></td>
-  </tr>
-  <tr>
-    <td><img src="Screenshots/7.png" width="300"></td>
-    <td><img src="Screenshots/8.png" width="300"></td>
-  </tr>
-</table>
+## Data
 
-<table>
-  <tr>
-    <td><img src="Screenshots/9.png" width="300"></td>
-    <td><img src="Screenshots/10.png" width="300"></td>
-  </tr>
-</table>
+[Kaggle Titanic dataset](https://www.kaggle.com/c/titanic)
 
----
+## Author
 
-## 🚀 Next Steps  
-- Deploy an **interactive dashboard** (Streamlit / Tableau / Power BI).  
-- Expand storytelling with more advanced visualizations.  
-
----
-
-## 📎 References
-- [Kaggle Titanic Dataset](https://www.kaggle.com/c/titanic)  
-- Historical context: *A Night to Remember* (Walter Lord, 1955)  
-
+Built by **Mahmoud Nagiub**, Software Engineering student at the Egyptian Chinese University. More projects on [my GitHub profile](https://github.com/MahmoudNagiubX).
