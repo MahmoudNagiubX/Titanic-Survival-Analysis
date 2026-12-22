@@ -1,28 +1,37 @@
-<div align="center">
+<a id="top"></a>
 
-<img src="docs/images/banner.webp" alt="Titanic Survival Analysis: who survived the Titanic, and what made the difference" width="100%" />
+<p align="center">
+  <img src="docs/images/banner.webp" alt="Titanic Survival Analysis: who survived the Titanic, and what made the difference" width="100%" />
+</p>
 
-**An exploration of 891 Titanic passengers in Python: cleaning the data, charting it and finding the patterns.**
+<p align="center">
+  <img src="https://img.shields.io/badge/language-Python-1E3A5F?style=flat-square&logo=python&logoColor=white" alt="language: Python" />
+  <img src="https://img.shields.io/badge/format-Jupyter%20notebook-1E3A5F?style=flat-square&logo=jupyter&logoColor=white" alt="format: Jupyter notebook" />
+  <img src="https://img.shields.io/badge/data-891%20passengers-1E3A5F?style=flat-square" alt="data: 891 passengers" />
+</p>
 
-<img src="https://img.shields.io/badge/Python-1E3A5F?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/pandas-1E3A5F?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-<img src="https://img.shields.io/badge/seaborn-1E3A5F?style=for-the-badge" alt="seaborn" />
-<img src="https://img.shields.io/badge/Jupyter-1E3A5F?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+<p align="center">
+  <a href="#overview"><b>Overview</b></a> &nbsp;•&nbsp; <a href="#findings"><b>Findings</b></a> &nbsp;•&nbsp; <a href="#method"><b>Method</b></a> &nbsp;•&nbsp; <a href="#getting-started"><b>Getting started</b></a> &nbsp;•&nbsp; <a href="#limitations"><b>Limitations</b></a>
+</p>
 
-[Findings](#findings) · [Method](#method) · [Run it](#run-it) · [Limitations](#limitations)
+## Overview
 
-</div>
+An exploration of 891 Titanic passengers in Python. The notebook cleans the data, charts it and looks for patterns in who survived. Overall, 38% of the passengers in this dataset did.
 
 ## Findings
 
-<img src="docs/images/survival-rates.webp" alt="Survival rates: women 74%, men 19%; first class 63%, second 47%, third 24%; children under 13 58%; alone 30%, families of two to four 58%, families of five or more 16%" width="100%" />
+<p align="center">
+  <img src="docs/images/survival-rates.webp" alt="Survival rates by sex, class, age and family size" width="100%" />
+</p>
 
-Overall, 38% of the passengers in this dataset survived.
+| Factor | Higher survival | Lower survival |
+| :--- | :--- | :--- |
+| **Sex** | Women, 74% | Men, 19% |
+| **Class** | First class, 63% | Third class, 24% |
+| **Age** | Children aged 12 or under, 58% | Adults |
+| **Family size** | Two to four people, 58% | Five or more, 16% |
 
-- **Being a woman mattered most.** 74% of women survived, against 19% of men.
-- **Class came next.** 63% of first class survived, against 24% of third class.
-- **Children did better than adults.** 58% of children aged 12 or under survived.
-- **A small family helped, a large one didn't.** Families of two to four people survived more often than people travelling alone, but families of five or more survived least.
+Sex made the biggest difference, then class. A small family helped, but people in large families survived least, even less often than those travelling alone (30%).
 
 ## Method
 
@@ -34,7 +43,18 @@ Overall, 38% of the passengers in this dataset survived.
 
 The full work, with every chart, is in [`Titanic_Analysis.ipynb`](Titanic_Analysis.ipynb). The figure above is drawn from [`Titanic.csv`](Titanic.csv) and leaves out passengers whose age is unknown in the age chart.
 
-## Run it
+## Built with
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-1E3A5F?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/pandas-1E3A5F?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-1E3A5F?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-1E3A5F?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/seaborn-1E3A5F?style=for-the-badge" alt="seaborn" />
+  <img src="https://img.shields.io/badge/Jupyter-1E3A5F?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
+
+## Getting started
 
 ```bash
 git clone https://github.com/MahmoudNagiubX/Titanic-Survival-Analysis.git
@@ -51,8 +71,12 @@ jupyter notebook Titanic_Analysis.ipynb
 
 ## Data
 
-[Kaggle Titanic dataset](https://www.kaggle.com/c/titanic)
+The data comes from the [Kaggle Titanic dataset](https://www.kaggle.com/c/titanic).
 
-## Author
+---
 
-Built by **Mahmoud Nagiub**, Software Engineering student at the Egyptian Chinese University. More projects on [my GitHub profile](https://github.com/MahmoudNagiubX).
+<p align="center">
+  Built by <a href="https://github.com/MahmoudNagiubX"><b>Mahmoud Nagiub</b></a>, Software Engineering student at the Egyptian Chinese University
+  <br />
+  <a href="https://github.com/MahmoudNagiubX">GitHub</a> &nbsp;•&nbsp; <a href="https://www.linkedin.com/in/mahmoudnagiubb/">LinkedIn</a> &nbsp;•&nbsp; <a href="#top">Back to top</a>
+</p>
