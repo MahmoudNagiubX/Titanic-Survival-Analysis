@@ -18,6 +18,13 @@
 
 An exploration of 891 Titanic passengers in Python. The notebook cleans the data, charts it and looks for patterns in who survived. Overall, 38% of the passengers in this dataset did.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/animated/survival-dark.svg" />
+    <img src="docs/animated/survival-light.svg" alt="Out of every 100 people, 74 women and 19 men survived. The ship rocks on the waves below." width="100%" />
+  </picture>
+</p>
+
 ## Findings
 
 <p align="center">
